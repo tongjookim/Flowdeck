@@ -1,0 +1,182 @@
+{
+  "host": "172.30.1.38",
+  "port": 8765,
+  "token": "",
+  "btAddress": "8C:68:BB:A0:07:9A",
+  "btName": "DESKTOP-4MAAPNB",
+  "pages": [
+    [
+      {
+        "label": "복사",
+        "icon": "copy",
+        "type": "hotkey",
+        "value": "CTRL+C",
+        "color": -14471078
+      },
+      {
+        "label": "잘라내기",
+        "icon": "cut",
+        "type": "hotkey",
+        "value": "CTRL+X",
+        "color": -14471078
+      },
+      {
+        "label": "실행취소",
+        "icon": "undo",
+        "type": "hotkey",
+        "value": "CTRL+Z",
+        "color": -14471078
+      },
+      {
+        "label": "저장",
+        "icon": "save",
+        "type": "hotkey",
+        "value": "CTRL+S",
+        "color": -14730450
+      },
+      {
+        "label": "검색",
+        "icon": "search",
+        "type": "hotkey",
+        "value": "WIN+S",
+        "color": -14730450
+      },
+      {
+        "label": "볼륨 -",
+        "icon": "volume_down",
+        "type": "media",
+        "value": "volume_down",
+        "color": -12966861
+      },
+      {
+        "label": "볼륨 +",
+        "icon": "volume_up",
+        "type": "media",
+        "value": "volume_up",
+        "color": -12966861
+      },
+      {
+        "label": "음소거",
+        "icon": "mute",
+        "type": "media",
+        "value": "mute",
+        "color": -12966861
+      },
+      {
+        "label": "재생/일시정지",
+        "icon": "play_pause",
+        "type": "media",
+        "value": "play_pause",
+        "color": -12963808
+      },
+      {
+        "label": "다음 곡",
+        "icon": "next",
+        "type": "media",
+        "value": "next",
+        "color": -12963808
+      },
+      {
+        "label": "구글",
+        "icon": "globe",
+        "type": "app",
+        "value": "https://www.google.com",
+        "color": -14013901
+      },
+      {
+        "label": "메모장",
+        "icon": "note",
+        "type": "app",
+        "value": "notepad",
+        "color": -14013901
+      },
+      {
+        "label": "계산기",
+        "icon": "calculator",
+        "type": "app",
+        "value": "calc",
+        "color": -14013901
+      },
+      {
+        "label": "화면 잠금",
+        "icon": "lock",
+        "type": "cmd",
+        "value": "rundll32.exe user32.dll,LockWorkStation",
+        "color": -12966861
+      },
+      {
+        "label": "",
+        "icon": "",
+        "type": "hotkey",
+        "value": "",
+        "color": -14999766
+      }
+    ]
+  ],
+  "dock": [
+    {
+      "label": "캡처",
+      "icon": "screenshot",
+      "type": "hotkey",
+      "value": "WIN+SHIFT+S",
+      "color": -14471078
+    },
+    {
+      "label": "작업 관리자",
+      "icon": "apps",
+      "type": "hotkey",
+      "value": "CTRL+SHIFT+ESC",
+      "color": -12963808
+    },
+    {
+      "label": "탐색기",
+      "icon": "folder",
+      "type": "hotkey",
+      "value": "WIN+E",
+      "color": -14730450
+    },
+    {
+      "label": "PC 잠금",
+      "icon": "lock",
+      "type": "cmd",
+      "value": "rundll32.exe user32.dll,LockWorkStation",
+      "color": -12966861
+    },
+    {
+      "label": "Claude",
+      "icon": "bolt",
+      "type": "app",
+      "value": "claude",
+      "color": -14428641
+    },
+    {
+      "label": "PuTTY",
+      "icon": "monitor",
+      "type": "app",
+      "value": "C:\\Program Files\\PuTTY\\putty.exe",
+      "color": -14801682
+    },
+    {
+      "label": "MS Word",
+      "icon": "note",
+      "type": "app",
+      "value": "winword.exe",
+      "color": -14699797
+    },
+    {
+      "label": "MS Excel",
+      "icon": "calculator",
+      "type": "app",
+      "value": "excel.exe",
+      "color": -14685898
+    },
+    {
+      "label": "Spotify",
+      "icon": "music",
+      "type": "app",
+      "value": "https://open.spotify.com",
+      "color": -14589014
+    }
+  ],
+  "theme": 0
+}

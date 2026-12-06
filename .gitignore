@@ -1,0 +1,29 @@
+# Gradle / Android
+.gradle/
+.idea/
+build/
+app/build/
+*.apk
+*.ap_
+*.aab
+local.properties
+.cxx/
+captures/
+.externalNativeBuild/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime / generated
+pc/agent.log
+pc/_deck_sync.xml
+pc/_deck_live.json
+pc/_deck_sync.json
+*.log
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

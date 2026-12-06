@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 기기 본체: 은은한 상단 하이라이트 + 아래쪽 그라데이션 -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="30dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="#FF20252F"
+                android:centerColor="#FF14181F"
+                android:endColor="#FF0D1015" />
+            <stroke
+                android:width="2dp"
+                android:color="#FF333A48" />
+        </shape>
+    </item>
+
+    <!-- 상단 광택 띠 -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="30dp" />
+            <gradient
+                android:angle="270"
+                android:startColor="#1EFFFFFF"
+                android:centerColor="#00FFFFFF"
+                android:endColor="#00000000" />
+        </shape>
+    </item>
+
+</layer-list>
