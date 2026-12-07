@@ -131,6 +131,9 @@
 14. **기본 앱 버튼** — Claude / PuTTY / MS Word / MS Excel / Spotify
 15. **Claude 경로 자동 탐색** — `C:\` 우선 탐색 → 스토어 AUMID 동적 폴백
 16. **Windows 관리 GUI** `deck_manager.pyw` — 추가/삭제/편집 + 드래그앤드롭 + 실시간 반영
+    - 2차 개편: 다크 카드 보드 UI(태블릿과 동일 순서), 사이드바 보드/테마,
+      카드 드래그·더블클릭 편집, **내 PC 앱 247개 선택기**(`list_apps.ps1`),
+      실시간 미리보기 편집창, 다크 타이틀바, 커스텀 슬림 스크롤바
 17. **실시간 동기화 함정 해결** — SharedPreferences 메모리 캐시 우회 (아래 참조)
 18. README.md / AGENTS.md 정리 + 바탕화면 배포 사본
 
